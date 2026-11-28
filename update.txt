@@ -1,5 +1,5 @@
-version=4.5.9
+version=4.5.10
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.9&t=1795897504
-sha256=54D757782E76A06C1E93D285357D05651554415A49253630B82FDD8A0CD9AD25
-changelog=v4.5.9 - 2026-11-28: حفظ الوحدات المستوردة من شيت الإكسيل تلقائياً وفوراً في جدول الوحدات الرئيسي وشاشة الوحدات، مع المزامنة التلقائية لجميع الوحدات المسجلة في الأصناف عند بدء التشغيل.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.10&t=1795900008
+sha256=0D990FE852DA25EA9F70B699AC4005677F40F828183E423E0DE7DDD6E7108045
+changelog=v4.5.10 - 2026-11-28: تصحيح ترميز اللغة العربية لعنوان عمود (الصنف) والأزرار التلقائية في الجداول وإلغاء أي تشويه في نصوص الهيدر في فواتير المشتريات والمبيعات والمخازن.
