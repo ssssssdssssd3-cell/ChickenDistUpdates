@@ -1,5 +1,5 @@
-version=4.5.10
+version=4.5.11
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.10&t=1795900008
-sha256=0D990FE852DA25EA9F70B699AC4005677F40F828183E423E0DE7DDD6E7108045
-changelog=v4.5.10 - 2026-11-28: تصحيح ترميز اللغة العربية لعنوان عمود (الصنف) والأزرار التلقائية في الجداول وإلغاء أي تشويه في نصوص الهيدر في فواتير المشتريات والمبيعات والمخازن.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.11&t=1795900281
+sha256=2D6B32B13764A680A49603A93159383F95818080FCDD73BD67C26A5B32862418
+changelog=v4.5.11 - 2026-11-28: حصر تحديد طريقة تسعير المشتريات (هامش ربح أو خصم موزع) من شاشة الإعدادات العامة فقط، وإزالة زر التبديل من شاشة المشتريات لمنع الموظف من تغييرها مع الحفاظ التام على إعدادات جميع العملاء الحاليين.
