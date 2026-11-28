@@ -9,6 +9,8 @@
     "rewrites": [
       { "source": "/mobile", "destination": "/mobile.html" },
       { "source": "/admin", "destination": "/admin.html" },
+      { "source": "/activator", "destination": "/activator.html" },
+      { "source": "/activator/**", "destination": "/activator.html" },
       { "source": "/store", "destination": "/store.html" },
       { "source": "/store/**", "destination": "/store.html" }
     ]

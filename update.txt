@@ -1,5 +1,5 @@
 version=4.5.5
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.5&t=1795887082
-sha256=BB2EA600B0D6D63A2680656CB80EC281F0F61767878304CC84CC32359A0702D9
-changelog=v4.5.5 - 2026-11-28: إصلاح خطأ حساب إجمالي المرتجعات وصافي الربح في تقرير مبيعات العملاء والمسدد (منع تكرار قيمة فاتورة المرتجع عند وجود أكثر من صنف بداخلها).
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.5&t=1795889735
+sha256=58F436190B148FB43470E555EB34613358DC10D18B42566EB14282DFBAFDA202
+changelog=v4.5.5 - 2026-11-28: إصلاح خطأ نشر الويب سايت (إزالة قسم functions من bot/firebase.json، وضمان إنشاء مجلد bot وتوليد firebase.json سليم تلقائياً عند العميل).
