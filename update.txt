@@ -1,5 +1,5 @@
-version=4.5.8
+version=4.5.9
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.8&t=1795896051
-sha256=6D15ECACF5DBCC1C4DD6309CFE7B2D54E79A3263B1D054607B173AAAB6808911
-changelog=v4.5.8 - 2026-11-28: تحسين وضوح وتباين الأرقام والنصوص في الثيمات الداكنة ومنع اختفاء الأرقام أثناء الكتابة أو التحديد، وإضافة عمود تاريخ الإضافة للعملاء في شاشة العملاء وقواعد البيانات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.9&t=1795897504
+sha256=54D757782E76A06C1E93D285357D05651554415A49253630B82FDD8A0CD9AD25
+changelog=v4.5.9 - 2026-11-28: حفظ الوحدات المستوردة من شيت الإكسيل تلقائياً وفوراً في جدول الوحدات الرئيسي وشاشة الوحدات، مع المزامنة التلقائية لجميع الوحدات المسجلة في الأصناف عند بدء التشغيل.
