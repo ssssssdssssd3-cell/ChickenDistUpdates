@@ -1,5 +1,5 @@
-version=4.5.6
+version=4.5.7
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.6&t=1795889910
-sha256=D7FDEDCDFF97225C82506556EF0B86A91CB468C855148C02DC88F02882DCE9A5
-changelog=v4.5.6 - 2026-11-28: إصلاح خطأ نشر الويب سايت (إنشاء مجلد bot/public وملفات MobileApp وتوليد firebase.json سليم تلقائياً عند العميل وإزالة قسم functions).
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.7&t=1795891820
+sha256=4A07C0751D9C2E98B89122345343F18AB085DF69654A6A4970FF2BA325BCE9F2
+changelog=v4.5.7 - 2026-11-28: إضافة عمود الكود الدولي (InternationalCode) في شاشة استيراد الأصناف من Excel مع المطابقة التلقائية والمعاينة والحفظ.
