@@ -1,5 +1,5 @@
-version=4.5.7
+version=4.5.8
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.7&t=1795891820
-sha256=4A07C0751D9C2E98B89122345343F18AB085DF69654A6A4970FF2BA325BCE9F2
-changelog=v4.5.7 - 2026-11-28: إضافة عمود الكود الدولي (InternationalCode) في شاشة استيراد الأصناف من Excel مع المطابقة التلقائية والمعاينة والحفظ.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.8&t=1795896051
+sha256=6D15ECACF5DBCC1C4DD6309CFE7B2D54E79A3263B1D054607B173AAAB6808911
+changelog=v4.5.8 - 2026-11-28: تحسين وضوح وتباين الأرقام والنصوص في الثيمات الداكنة ومنع اختفاء الأرقام أثناء الكتابة أو التحديد، وإضافة عمود تاريخ الإضافة للعملاء في شاشة العملاء وقواعد البيانات.
