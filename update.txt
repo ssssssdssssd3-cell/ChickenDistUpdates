@@ -1,5 +1,5 @@
-version=4.5.5
+version=4.5.6
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.5&t=1795889735
-sha256=58F436190B148FB43470E555EB34613358DC10D18B42566EB14282DFBAFDA202
-changelog=v4.5.5 - 2026-11-28: إصلاح خطأ نشر الويب سايت (إزالة قسم functions من bot/firebase.json، وضمان إنشاء مجلد bot وتوليد firebase.json سليم تلقائياً عند العميل).
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.6&t=1795889910
+sha256=D7FDEDCDFF97225C82506556EF0B86A91CB468C855148C02DC88F02882DCE9A5
+changelog=v4.5.6 - 2026-11-28: إصلاح خطأ نشر الويب سايت (إنشاء مجلد bot/public وملفات MobileApp وتوليد firebase.json سليم تلقائياً عند العميل وإزالة قسم functions).
