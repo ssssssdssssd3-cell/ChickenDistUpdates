@@ -1,5 +1,5 @@
-version=4.5.12
+version=4.5.13
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.12&t=1795907736
-sha256=3166A8D68AC6CB0D71C8B6A3632AF1665BC8FD944E67853DCB09654483DB4D82
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.13&t=1795910611
+sha256=9E9B46F77458CFBB8FB247A37EFD9F942EC8977C65349BB6EFFB242728D33595
 changelog=v4.5.11 - 2026-11-28: حصر تحديد طريقة تسعير المشتريات (هامش ربح أو خصم موزع) من شاشة الإعدادات العامة فقط، وإزالة زر التبديل من شاشة المشتريات لمنع الموظف من تغييرها مع الحفاظ التام على إعدادات جميع العملاء الحاليين.
