@@ -1,5 +1,5 @@
-version=4.5.16
+version=4.5.17
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.16&t=1796042727
-sha256=7CDAC3FABD433CDEF813EE5852E207E97E85DBF0D1F4D87D5BACDEB5F5B5BE5C
-changelog=v4.5.16 - 2026-11-30: إصلاح عدم ظهور بيانات قائمة الدخل والمزامنة اليومية للأرباح في تطبيق الموبايل (تصحيح أسماء أعمدة الرواتب والإهلاك)، وإصلاح تكرار قيمة المرتجع في تقرير مبيعات العملاء.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.17&t=1796145755
+sha256=CA714C156CCF3C8889B6F83C46334A8FAB32DAE2BE622C194126830CC4583B2C
+changelog=v4.5.17 - 2026-12-01: إضافة اختيار الخزينة في شاشة كشف وحسابات الموظفين عند صرف السلف والرواتب أو التحصيل النقدي مع عرض اسم الخزينة في كشف الحساب وحساب الرصيد التراكمي من الرصيد السابق ومنع التأثير الخاطئ على الخزينة في القيود الدفترية.
