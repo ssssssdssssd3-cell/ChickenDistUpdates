@@ -1,5 +1,5 @@
-version=4.5.17
+version=4.5.18
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.17&t=1796145755
-sha256=CA714C156CCF3C8889B6F83C46334A8FAB32DAE2BE622C194126830CC4583B2C
-changelog=v4.5.17 - 2026-12-01: إضافة اختيار الخزينة في شاشة كشف وحسابات الموظفين عند صرف السلف والرواتب أو التحصيل النقدي مع عرض اسم الخزينة في كشف الحساب وحساب الرصيد التراكمي من الرصيد السابق ومنع التأثير الخاطئ على الخزينة في القيود الدفترية.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.18&t=1796146170
+sha256=472E675BF1230A03EFA29E55D04F84696C8D4B6AAEE2F8EBBB4EDFB64C28E032
+changelog=v4.5.18 - 2026-12-01: إضافة أزرار طباعة وتصدير PDF في شاشة المخازن لكشف كميات المخزن المحدد بشكل منظم ومهيأ للمطابقة والجرد (يتضمن خانة الجرد الفعلي والتوقيعات وترقيم الصفحات).
