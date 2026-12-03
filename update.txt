@@ -1,5 +1,5 @@
-version=4.5.21
+version=4.5.22
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.21&t=1796329733
-sha256=AF0AD8881D29ED4386BD1661683E6ADA725975B2095997C20763E2ABCDAE8A40
-changelog=v4.5.21 - 2026-12-03: إصلاح عدم حفظ صلاحيات الموظف الجديد بسبب إعادة تحديد أول صف في جدول الموظفين بعد الحفظ، وتحسين التحقق من حفظ الصلاحيات وقراءتها.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.22&t=1796331732
+sha256=8FE68416CDAED777E82B5C21A64C3E118181B94E743E6424B7FB9956EBF1F246
+changelog=v4.5.22 - 2026-12-03: إضافة صلاحية البيع بالمبلغ في فاتورة البيع والكاشير لحساب الوزن/الكمية تلقائياً بدقة 4 خانات عشرية مع فحص المخزون والخصم، وإصلاح الأعمدة الناقصة في جدول الصلاحيات.
