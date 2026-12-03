@@ -1,5 +1,5 @@
-version=4.5.20
+version=4.5.21
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.20&t=1796326395
-sha256=25A5EAE52428343090A435DF80866DEA2969D3677CD42D5A8B6E495C49C7A807
-changelog=v4.5.20 - 2026-12-03: تفعيل خيار استبدال الأصناف (قطعة بقطعة) في شاشة المرتجعات لنشاط الملابس فقط.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.21&t=1796329733
+sha256=AF0AD8881D29ED4386BD1661683E6ADA725975B2095997C20763E2ABCDAE8A40
+changelog=v4.5.21 - 2026-12-03: إصلاح عدم حفظ صلاحيات الموظف الجديد بسبب إعادة تحديد أول صف في جدول الموظفين بعد الحفظ، وتحسين التحقق من حفظ الصلاحيات وقراءتها.
