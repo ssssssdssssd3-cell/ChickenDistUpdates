@@ -1,5 +1,5 @@
-version=4.5.19
+version=4.5.20
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.19&t=1796311914
-sha256=B5F36C188AAF1D04A7BA5400697C6086D9CD0349BF0F08AC2D46C018BCB681E8
-changelog=v4.5.19 - 2026-12-03: إضافة عمود ونسبة ربح كل فاتورة ونسبة الربح الإجمالية للمخزن المحدد في سجل المبيعات مع خيار الطباعة وتصدير PDF شامل الإجماليات، وإصلاح تسجيل وعرض المرتجع والاستبدال النقدي في كشف حساب العميل.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.20&t=1796326395
+sha256=25A5EAE52428343090A435DF80866DEA2969D3677CD42D5A8B6E495C49C7A807
+changelog=v4.5.20 - 2026-12-03: تفعيل خيار استبدال الأصناف (قطعة بقطعة) في شاشة المرتجعات لنشاط الملابس فقط.
