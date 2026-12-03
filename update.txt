@@ -1,5 +1,5 @@
-version=4.5.22
+version=4.5.23
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.22&t=1796331732
-sha256=8FE68416CDAED777E82B5C21A64C3E118181B94E743E6424B7FB9956EBF1F246
-changelog=v4.5.22 - 2026-12-03: إضافة صلاحية البيع بالمبلغ في فاتورة البيع والكاشير لحساب الوزن/الكمية تلقائياً بدقة 4 خانات عشرية مع فحص المخزون والخصم، وإصلاح الأعمدة الناقصة في جدول الصلاحيات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.23&t=1796333406
+sha256=F1E2AA76C4140FEE9F1AFDE309A1077B91D311F921FAF0103D9CA2DEA31FCC9F
+changelog=v4.5.23 - 2026-12-03: تحديث عرض خلية الكمية وإجمالي التكلفة في جدول فاتورة البيع مباشرة عند تعديل عمود الإجمالي لحساب الوزن بالمبلغ.
