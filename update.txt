@@ -1,5 +1,5 @@
-version=4.5.24
+version=4.5.25
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.24&t=1796407409
-sha256=F65904B6C49CEF57F928AAC35B9F7A3D38E9FFE8B72633FF315A628C068C724C
-changelog=v4.5.24 - 2026-12-04: إصلاح عدم ظهور الصنف البديل عند اختياره من شاشة البحث في وضع استبدال الأصناف (نشاط الملابس).
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.25&t=1796411188
+sha256=49EAAEA8A2E970C30A0E9667286BC560E3C52A70EDFEA9CCF40957D8C57F04C9
+changelog=v4.5.25 - 2026-12-04: إضافة خصم % وقيمة خصم على الصنف البديل في شاشة الاستبدال، وتفعيل زر Delete لحذف السطر المحدد في فاتورة البيع مع إضافة اختصار F8 للوقوف على كمية آخر سطر.
