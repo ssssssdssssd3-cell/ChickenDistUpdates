@@ -1,5 +1,5 @@
-version=4.5.23
+version=4.5.24
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.23&t=1796333406
-sha256=F1E2AA76C4140FEE9F1AFDE309A1077B91D311F921FAF0103D9CA2DEA31FCC9F
-changelog=v4.5.23 - 2026-12-03: تحديث عرض خلية الكمية وإجمالي التكلفة في جدول فاتورة البيع مباشرة عند تعديل عمود الإجمالي لحساب الوزن بالمبلغ.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.24&t=1796407409
+sha256=F65904B6C49CEF57F928AAC35B9F7A3D38E9FFE8B72633FF315A628C068C724C
+changelog=v4.5.24 - 2026-12-04: إصلاح عدم ظهور الصنف البديل عند اختياره من شاشة البحث في وضع استبدال الأصناف (نشاط الملابس).
