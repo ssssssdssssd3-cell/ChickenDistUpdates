@@ -1,5 +1,5 @@
 version=4.5.25
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.25&t=1796411188
-sha256=49EAAEA8A2E970C30A0E9667286BC560E3C52A70EDFEA9CCF40957D8C57F04C9
-changelog=v4.5.25 - 2026-12-04: إضافة خصم % وقيمة خصم على الصنف البديل في شاشة الاستبدال، وتفعيل زر Delete لحذف السطر المحدد في فاتورة البيع مع إضافة اختصار F8 للوقوف على كمية آخر سطر.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.25&t=1796412505
+sha256=B66983DC22534C7B1A860DBF6CA8C12D211739560AC976A0D755E86750F72D41
+changelog=v4.5.25 - 2026-12-04: إضافة خصم نسبة/قيمة على الصنف البديل في شاشة الاستبدال، وتفعيل زر Delete لحذف السطر المحدد في فاتورة البيع، وإضافة اختصار F8 للانتقال مباشرة لعمود الكمية في آخر سطر.
