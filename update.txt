@@ -1,5 +1,5 @@
-version=4.5.25
+version=4.5.26
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.25&t=1796412505
-sha256=B66983DC22534C7B1A860DBF6CA8C12D211739560AC976A0D755E86750F72D41
-changelog=v4.5.25 - 2026-12-04: إضافة خصم نسبة/قيمة على الصنف البديل في شاشة الاستبدال، وتفعيل زر Delete لحذف السطر المحدد في فاتورة البيع، وإضافة اختصار F8 للانتقال مباشرة لعمود الكمية في آخر سطر.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.26&t=1796560199
+sha256=63E745DFD306479147A499AB3FC014EDD6724DFDCDF3FACA6DEA455E57F57CA6
+changelog=v4.5.26 - 2026-12-06: مطابقة الطباعة وتصدير PDF في شاشة التقارير مع الفلاتر النشطة وإظهار الفلاتر في الترويسة، وإظهار جميع الموردين النشطين وأرصدتهم في تقرير مديونيات ومشتريات الموردين.
