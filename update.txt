@@ -1,5 +1,5 @@
-version=4.5.26
+version=4.5.27
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.26&t=1796560199
-sha256=63E745DFD306479147A499AB3FC014EDD6724DFDCDF3FACA6DEA455E57F57CA6
-changelog=v4.5.26 - 2026-12-06: مطابقة الطباعة وتصدير PDF في شاشة التقارير مع الفلاتر النشطة وإظهار الفلاتر في الترويسة، وإظهار جميع الموردين النشطين وأرصدتهم في تقرير مديونيات ومشتريات الموردين.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.27&t=1796563243
+sha256=40DEDB18B5A69143F0E9BC111F8585457E7395843693099D30117DDF423A56FD
+changelog=v4.5.27 - 2026-12-06: إظهار جميع الموردين النشطين وأرصدتهم الحالية في تقرير المدفوعات للموردين والتسويات.
