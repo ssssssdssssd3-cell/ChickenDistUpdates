@@ -1,5 +1,5 @@
-version=4.5.27
+version=4.5.28
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.27&t=1796563243
-sha256=40DEDB18B5A69143F0E9BC111F8585457E7395843693099D30117DDF423A56FD
-changelog=v4.5.27 - 2026-12-06: إظهار جميع الموردين النشطين وأرصدتهم الحالية في تقرير المدفوعات للموردين والتسويات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.28&t=1796647362
+sha256=F277FCA421D854ECB674A31D0517786BD018BDBE5D62A0E807A9037115C4764D
+changelog=v4.5.28 - 2026-12-07: إصلاح حساب الوحدات بعد تعديل الإجمالي، وتفعيل خيار فتح الوردية الإلزامي ومنع البيع بدون وردية، وإضافة رسالة تأكيد عند الضغط على F2.
