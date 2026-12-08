@@ -1,5 +1,5 @@
-version=4.5.28
+version=4.5.29
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.28&t=1796647362
-sha256=F277FCA421D854ECB674A31D0517786BD018BDBE5D62A0E807A9037115C4764D
-changelog=v4.5.28 - 2026-12-07: إصلاح حساب الوحدات بعد تعديل الإجمالي، وتفعيل خيار فتح الوردية الإلزامي ومنع البيع بدون وردية، وإضافة رسالة تأكيد عند الضغط على F2.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.29&t=1796757907
+sha256=5E60F816B3309A9B2B976BF77935FBCB9BCEBFC42E1B397A1B8A53955D77EEE3
+changelog=v4.5.29 - 2026-12-08: إصلاح ظهور واختيار المنتج النهائي في شاشات التصنيع والوصفات (BOM وأمر التشغيل) وإضافة زر بحث في أمر التصنيع.
