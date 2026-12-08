@@ -1,5 +1,5 @@
-version=4.5.30
+version=4.5.31
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.30&t=1796758653
-sha256=988071B34FD25A5F6281B1AF78A6910A03DBA9B03FCEB2F7EFD19B6A7551210C
-changelog=v4.5.30 - 2026-12-08: إخفاء نص تنبيه الخصم الزائد في شاشة المرتجع وإظهار عمودي الموديل والماركة في تخصيص أعمدة فاتورة البيع لنشاط الملابس.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.31&t=1796760901
+sha256=A0DAA32559B1908B688FFD2AB61B3E90308A253E3F64B2B507859B685384726C
+changelog=v4.5.31 - 2026-12-08: منع تكرار سيريال الجهاز (IMEI) نهائياً في فواتير المشتريات سواء عند المسح الفردي أو اللصق الجماعي أو التعديل المباشر وحفظ الفاتورة.
