@@ -1,5 +1,5 @@
-version=4.5.29
+version=4.5.30
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.29&t=1796757907
-sha256=5E60F816B3309A9B2B976BF77935FBCB9BCEBFC42E1B397A1B8A53955D77EEE3
-changelog=v4.5.29 - 2026-12-08: إصلاح ظهور واختيار المنتج النهائي في شاشات التصنيع والوصفات (BOM وأمر التشغيل) وإضافة زر بحث في أمر التصنيع.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.30&t=1796758653
+sha256=988071B34FD25A5F6281B1AF78A6910A03DBA9B03FCEB2F7EFD19B6A7551210C
+changelog=v4.5.30 - 2026-12-08: إخفاء نص تنبيه الخصم الزائد في شاشة المرتجع وإظهار عمودي الموديل والماركة في تخصيص أعمدة فاتورة البيع لنشاط الملابس.
