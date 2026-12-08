@@ -1,5 +1,5 @@
-version=4.5.31
+version=4.5.32
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.31&t=1796760901
-sha256=A0DAA32559B1908B688FFD2AB61B3E90308A253E3F64B2B507859B685384726C
-changelog=v4.5.31 - 2026-12-08: منع تكرار سيريال الجهاز (IMEI) نهائياً في فواتير المشتريات سواء عند المسح الفردي أو اللصق الجماعي أو التعديل المباشر وحفظ الفاتورة.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.32&t=1796762025
+sha256=76517231E129DB845CFEB838A4C9901ECB820BD12CD33B1E58352D06C713635E
+changelog=v4.5.32 - 2026-12-08: إلغاء الاختيار التلقائي لأول سيريال (IMEI) عند إضافة الصنف يدوياً في البيع ونقاط البيع وإلزام الكاشير بمسح أو تحديد السيريال الفعلي قبل الحفظ.
