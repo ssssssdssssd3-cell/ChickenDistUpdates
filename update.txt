@@ -1,5 +1,5 @@
-version=4.5.36
+version=4.5.37
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.36&t=1796943748
-sha256=5EA87D838207068B08B8B11372D089557FD7670E2E1BC880ECE2A9273EDF01AC
-changelog=v4.5.36 - 2026-12-11: إظهار تنبيه فتح الوردية فور فتح شاشة البيع أو الكاشير قبل إضافة أي أصناف عند تفعيل خيار إلزام فتح الوردية.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.37&t=1796944343
+sha256=ADB984431A641D1C7CD7ED1D0C7FB606339AC25AD778183BEFD3F7EB937669F9
+changelog=v4.5.37 - 2026-12-11: ضبط مدة البحث الافتراضية في جميع التقارير لتكون اليوم (24 ساعة) مع إمكانية تعديلها، وإصلاح قص زر الواتساب في شاشة مرتجع المبيعات على الشاشات المتوسطة.
