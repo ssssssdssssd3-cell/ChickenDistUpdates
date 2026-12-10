@@ -1,5 +1,5 @@
-version=4.5.32
+version=4.5.33
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.32&t=1796762025
-sha256=76517231E129DB845CFEB838A4C9901ECB820BD12CD33B1E58352D06C713635E
-changelog=v4.5.32 - 2026-12-08: إلغاء الاختيار التلقائي لأول سيريال (IMEI) عند إضافة الصنف يدوياً في البيع ونقاط البيع وإلزام الكاشير بمسح أو تحديد السيريال الفعلي قبل الحفظ.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.33&t=1796895566
+sha256=F63DFA864FEFDC1C63B364BCF6BFA8D9B514B68F701B83C8EDBE7E8D878FAEE7
+changelog=v4.5.33 - 2026-12-10: إضافة فلتر حالة الرصيد في التقارير مع الطباعة حسب الفلتر، وإضافة تقرير أرصدة ومديونيات الموردين (يشمل الرصيد الافتتاحي بدون حركات)، والوقوف تلقائياً على خانة الكمية عند إضافة صنف من شاشة البحث في البيع.
