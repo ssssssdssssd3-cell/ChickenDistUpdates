@@ -1,5 +1,5 @@
-version=4.5.34
+version=4.5.35
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.34&t=1796942748
-sha256=9501514E3DB4D11BA4D79C485C92D554A279D37C257D372AFB953507D7339DAD
-changelog=v4.5.34 - 2026-12-10: إعادة تصميم إيصال المرتجع وإصلاح قص السعر، وتفعيل عمود الخصم في الريسيت، وإصلاح باركود الفاتورة ليقرأه الاسكنر، وتقوية وتكبير الشعار في الطباعة الحرارية.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.35&t=1796943350
+sha256=8DE41F63B4537C8069F6A9FAC1EA9C8ADB5EB14CDE0A423CE10B8B305D29CA3D
+changelog=v4.5.35 - 2026-12-11: إضافة إرسال مرتجع المشتريات ومرتجع المبيعات عبر الواتساب بصورة فاتورة منظمة احترافية (نموذج الطارق) توضح الأصناف المرتجعة وإجمالي المرتجع.
