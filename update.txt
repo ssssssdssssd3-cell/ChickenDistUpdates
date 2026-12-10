@@ -1,5 +1,5 @@
-version=4.5.35
+version=4.5.36
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.35&t=1796943350
-sha256=8DE41F63B4537C8069F6A9FAC1EA9C8ADB5EB14CDE0A423CE10B8B305D29CA3D
-changelog=v4.5.35 - 2026-12-11: إضافة إرسال مرتجع المشتريات ومرتجع المبيعات عبر الواتساب بصورة فاتورة منظمة احترافية (نموذج الطارق) توضح الأصناف المرتجعة وإجمالي المرتجع.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.36&t=1796943748
+sha256=5EA87D838207068B08B8B11372D089557FD7670E2E1BC880ECE2A9273EDF01AC
+changelog=v4.5.36 - 2026-12-11: إظهار تنبيه فتح الوردية فور فتح شاشة البيع أو الكاشير قبل إضافة أي أصناف عند تفعيل خيار إلزام فتح الوردية.
