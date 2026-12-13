@@ -1,5 +1,5 @@
-version=4.5.39
+version=4.5.40
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.39&t=1797186139
-sha256=12178BC7281C15169077B756E1D8F332E647C9741883A10706A79B841A713C2D
-changelog=v4.5.39 - 2026-12-13: إضافة عمود ملاحظات أمام كل صنف في فاتورة البيع وإتاحته في تخصيص الأعمدة لجميع الأنشطة، وطباعة الملاحظة مع اسم الصنف بفاصل (-) فقط.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.40&t=1797191706
+sha256=0F7731F3D0228F11A033AE9D4DE3DDF7287271D42AF77A7A026B1CB5A92CF650
+changelog=v4.5.40 - 2026-12-13: محاذاة اسم الصنف من اليمين في طباعة A4، وإزالة عمود الملاحظات المكرر في الطباعة، وإظهار الملاحظة بجانب اسم الصنف في تقرير تفاصيل سطور المبيعات.
