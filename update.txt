@@ -1,5 +1,5 @@
-version=4.5.38
+version=4.5.39
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.38&t=1796944485
-sha256=C87A6FB2ACE4D5807F9C185035F0301AA0E606779582B26FD1CACE4E9A8A999A
-changelog=v4.5.38 - 2026-12-11: إضافة قائمة منسدلة لتقارير المشتريات التفصيلية داخل قائمة المشتريات مثل تقارير المبيعات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.39&t=1797186139
+sha256=12178BC7281C15169077B756E1D8F332E647C9741883A10706A79B841A713C2D
+changelog=v4.5.39 - 2026-12-13: إضافة عمود ملاحظات أمام كل صنف في فاتورة البيع وإتاحته في تخصيص الأعمدة لجميع الأنشطة، وطباعة الملاحظة مع اسم الصنف بفاصل (-) فقط.
