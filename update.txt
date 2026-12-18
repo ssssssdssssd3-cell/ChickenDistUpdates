@@ -1,5 +1,5 @@
-version=4.5.41
+version=4.5.42
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.41&t=1797193102
-sha256=9C55C7E925F4DAC194A03DE0AE92C78367DB227873856E8A40552C1962381201
-changelog=v4.5.41 - 2026-12-13: إظهار ملاحظة الصنف بجانب اسم الصنف بصيغة (اسم الصنف - الملاحظة) في جدول تفاصيل الأصناف بشاشة سجل المبيعات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.42&t=1797620257
+sha256=0DC95EBE3B217C876BB320FA672E725711A4E514E6D1EBC5ECC36BA6B666F0AF
+changelog=v4.5.42 - 2026-12-18: إصلاح استدعاء الفواتير المعلقة في شاشة المبيعات ونقاط البيع للحفاظ على الوحدة الصغرى والسيريال (IMEI) وباقي تفاصيل الصنف كما تم تعليقها.
