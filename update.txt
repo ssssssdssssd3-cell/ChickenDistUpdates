@@ -1,5 +1,5 @@
-version=4.5.42
+version=4.5.43
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.42&t=1797620257
-sha256=0DC95EBE3B217C876BB320FA672E725711A4E514E6D1EBC5ECC36BA6B666F0AF
-changelog=v4.5.42 - 2026-12-18: إصلاح استدعاء الفواتير المعلقة في شاشة المبيعات ونقاط البيع للحفاظ على الوحدة الصغرى والسيريال (IMEI) وباقي تفاصيل الصنف كما تم تعليقها.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.43&t=1797620603
+sha256=6B60ADAEF5E1D8F4DE67847AE34257CC83358DF7B3A4286C66C44807D1CB1926
+changelog=v4.5.43 - 2026-12-18: إضافة عمود الوزن (مربع اختيار) في شجرة المواد المعيارية للتصنيع مع عرض إجمالي وزن الأصناف المحددة أسفل الشاشة وحفظها.
