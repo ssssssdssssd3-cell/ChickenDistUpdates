@@ -1,5 +1,5 @@
-version=4.5.43
+version=4.5.44
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.43&t=1797620603
-sha256=6B60ADAEF5E1D8F4DE67847AE34257CC83358DF7B3A4286C66C44807D1CB1926
-changelog=v4.5.43 - 2026-12-18: إضافة عمود الوزن (مربع اختيار) في شجرة المواد المعيارية للتصنيع مع عرض إجمالي وزن الأصناف المحددة أسفل الشاشة وحفظها.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.44&t=1797667370
+sha256=FB0BA3E2B778EC2693819E27D4D17A274F41950AC2686D2CB3D910652F39A3C5
+changelog=v4.5.44 - 2026-12-19: إضافة إمكانية تحديد مخزن مستقل للمنتج النهائي عن مخزن الخامات في شاشات أمر التشغيل والإنتاج التصنيعي.
