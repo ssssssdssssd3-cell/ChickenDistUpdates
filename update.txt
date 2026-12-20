@@ -1,5 +1,5 @@
-version=4.5.50
+version=4.5.51
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.50&t=1797772048
-sha256=FD6EC4CEE07972BAF0171600C6E760935C0C6AE0FDCAB9B0CC2684C9A5AF5795
-changelog=v4.5.50 - 2026-12-20: إضافة صلاحية الدفع المختلط (كاش + فيزا) في صلاحيات الموظفين وربطها بشاشات البيع والكاشير.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.51&t=1797788165
+sha256=F215E0F0953F552EDD8DDB7093A8666400722AE627EEBF51002710038FB9420D
+changelog=v4.5.51 - 2026-12-20: إضافة نماذج المتجر للأجهزة المنزلية (معرض العروسة) والأدوات المنزلية، وإتاحة تحكم العميل بصورة كل قسم، وتحديث شريط المميزات والبانر الترويجي تلقائياً حسب النشاط.
