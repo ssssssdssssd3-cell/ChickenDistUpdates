@@ -1,5 +1,5 @@
-version=4.5.49
+version=4.5.50
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.49&t=1797770457
-sha256=243F0B3C30D13FD0B457FEB16EB8183B4D03BFCB8DFE85700531EF2F122462E1
-changelog=v4.5.49 - 2026-12-20: مزامنة تلقائية وخفيفة لكاش الأصناف والعملاء والموردين بين الجهاز الرئيسي والأجهزة الفرعية على الشبكة وتحديث الشاشات المفتوحة فوراً.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.50&t=1797772048
+sha256=FD6EC4CEE07972BAF0171600C6E760935C0C6AE0FDCAB9B0CC2684C9A5AF5795
+changelog=v4.5.50 - 2026-12-20: إضافة صلاحية الدفع المختلط (كاش + فيزا) في صلاحيات الموظفين وربطها بشاشات البيع والكاشير.
