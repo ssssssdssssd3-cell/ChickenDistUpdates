@@ -1,5 +1,5 @@
-version=4.5.48
+version=4.5.49
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.48&t=1797767532
-sha256=628F0D389EC81AA326507B0E8BBA889D9CBB310D18D40664C73E12CBF72D0048
-changelog=v4.5.48 - 2026-12-20: تصغير وتنسيق محتوى جميع شاشات التصنيع (أمر التشغيل، المواد الخام، تقارير التصنيع) لتناسب الشاشات ذات الدقة المنخفضة.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.49&t=1797770457
+sha256=243F0B3C30D13FD0B457FEB16EB8183B4D03BFCB8DFE85700531EF2F122462E1
+changelog=v4.5.49 - 2026-12-20: مزامنة تلقائية وخفيفة لكاش الأصناف والعملاء والموردين بين الجهاز الرئيسي والأجهزة الفرعية على الشبكة وتحديث الشاشات المفتوحة فوراً.
