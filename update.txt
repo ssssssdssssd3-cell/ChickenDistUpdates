@@ -1,5 +1,5 @@
-version=4.5.45
+version=4.5.46
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.45&t=1797756085
-sha256=A9177546F8D8CBAEA66DD8DC49B09FC92391875FC056DD1BE638411EC97A9223
-changelog=v4.5.45 - 2026-12-20: توحيد محاذاة السطور في الجداول لتبدأ من اليمين في جميع الشاشات بدون تباين بين الصفوف، وإضافة اسكربتات تصفير البيانات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.46&t=1797757694
+sha256=EE156EF983624DEAC6A98D441B15A7A1147131B8FCD165D3EF3C074481E29F26
+changelog=v4.5.46 - 2026-12-20: إضافة مخزن المنتج النهائي في أمر التشغيل (FrmProductionOrder)، وإضافة عمود الوزن وإجمالي الوزن المحدد في شجرة المواد (FrmRecipeManagement)، وإزالة شاشات التصنيع القديمة.
