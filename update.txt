@@ -1,5 +1,5 @@
-version=4.5.47
+version=4.5.48
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.47&t=1797766742
-sha256=62D1428F468D0D7EBE0EB3957D4688B94287D80379995FA1F088610E06D11884
-changelog=v4.5.47 - 2026-12-20: تصغير وتنسيق محتوى شاشة سجل ومتابعة أوامر التصنيع (FrmProductionTracking) لتناسب الشاشات ذات الدقة المنخفضة بدون قص أو تكدس.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.48&t=1797767532
+sha256=628F0D389EC81AA326507B0E8BBA889D9CBB310D18D40664C73E12CBF72D0048
+changelog=v4.5.48 - 2026-12-20: تصغير وتنسيق محتوى جميع شاشات التصنيع (أمر التشغيل، المواد الخام، تقارير التصنيع) لتناسب الشاشات ذات الدقة المنخفضة.
