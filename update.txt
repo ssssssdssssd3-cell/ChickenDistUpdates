@@ -1,5 +1,5 @@
-version=4.5.46
+version=4.5.47
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.46&t=1797757694
-sha256=EE156EF983624DEAC6A98D441B15A7A1147131B8FCD165D3EF3C074481E29F26
-changelog=v4.5.46 - 2026-12-20: إضافة مخزن المنتج النهائي في أمر التشغيل (FrmProductionOrder)، وإضافة عمود الوزن وإجمالي الوزن المحدد في شجرة المواد (FrmRecipeManagement)، وإزالة شاشات التصنيع القديمة.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.47&t=1797766742
+sha256=62D1428F468D0D7EBE0EB3957D4688B94287D80379995FA1F088610E06D11884
+changelog=v4.5.47 - 2026-12-20: تصغير وتنسيق محتوى شاشة سجل ومتابعة أوامر التصنيع (FrmProductionTracking) لتناسب الشاشات ذات الدقة المنخفضة بدون قص أو تكدس.
