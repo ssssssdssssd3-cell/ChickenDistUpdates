@@ -1,5 +1,5 @@
-version=4.5.51
+version=4.5.52
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.51&t=1797788165
-sha256=F215E0F0953F552EDD8DDB7093A8666400722AE627EEBF51002710038FB9420D
-changelog=v4.5.51 - 2026-12-20: إضافة نماذج المتجر للأجهزة المنزلية (معرض العروسة) والأدوات المنزلية، وإتاحة تحكم العميل بصورة كل قسم، وتحديث شريط المميزات والبانر الترويجي تلقائياً حسب النشاط.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.52&t=1797790059
+sha256=1D3F7CA0FF343AF97AD5827810C37E46060A10837CE79A7AD9420C57AD67DC71
+changelog=v4.5.52 - 2026-12-20: إضافة خيار عميل غير مسجل في فاتورة البيع وطباعة اسمه في الفاتورة والمرتجع، وإتاحة البحث وطباعة تقرير المبيعات باسم العميل غير المسجل.
