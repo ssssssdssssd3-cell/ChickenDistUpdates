@@ -1,5 +1,5 @@
 version=4.5.54
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.54&t=1797865203
-sha256=721A4F1D72BB62EE711F2C901D410EB7E08C29F9841D549F956CC3DCB9C6D3D6
-changelog=v4.5.54 - 2026-12-21: إضافة خيار غير مسجل في شاشة مرتجع المبيعات للبحث عن فواتير العملاء غير المسجلين وطباعة أسمائهم في المرتجع العام.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.54&t=1797866501
+sha256=707EE83AA8B7F0FDBA7681C0B566395C53261458F9BD9B904EB9754763A702ED
+changelog=v4.5.54 - 2026-12-21: إضافة خيار عميل غير مسجل والبحث باسمه في شاشة مرتجع المبيعات وحفظه وطباعته في إيصال المرتجع.
