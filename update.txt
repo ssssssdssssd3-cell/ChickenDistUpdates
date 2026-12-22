@@ -1,5 +1,5 @@
-version=4.5.62
+version=4.5.63
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.62&t=1797955942
-sha256=8BB10319CA9D7F795B70D988E11672FB8FA18D497569D780050AAF9151C48090
-changelog=v4.5.62 - 2026-12-22: تقسيم خصم إجمالي فاتورة الشراء على تكلفة الأصناف وأسعار الشراء، وإضافة أعمدة (قبل الخصم، خصم الأصناف، خصم الفاتورة، بعد الخصم، التكلفة بعد الخصم) في سجل المشتريات.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.63&t=1797956351
+sha256=530925BDA65145C2AD9EA1B6AB98D5BC8538D748AE739CDEF6958EDF34420158
+changelog=v4.5.63 - 2026-12-22: تطبيق خصم الصنف المحدد في كارت الصنف تلقائياً في خانة خصم السطر بفاتورة البيع وشاشة البحث وشاشة الكاشير (POS) مع إظهار السعر الأصلي قبل الخصم.
