@@ -1,5 +1,5 @@
-version=4.5.56
+version=4.5.57
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.56&t=1797874252
-sha256=D8DC2BF387E52528523A21CDC91F07284FE47D8D6C88F2C91D3C920CE2564486
-changelog=v4.5.56 - 2026-12-21: تسهيل التنقل بالكيبورد في شاشة البحث (الوحدة -> الكمية -> سعر البيع -> إنزال الصنف)، وإخفاء الماركة واللون من البحث عند إخفائها في تخصيص الأعمدة.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.57&t=1797952109
+sha256=67035AD103CEC86074EF0B3CF6005D4A12EBCB3D1A965CDD5506B346F352D4D7
+changelog=v4.5.57 - 2026-12-22: ضبط تسلسل التنقل بـ Enter في شاشة البحث: البحث -> الأصناف -> الوحدات -> الكمية -> إنزال الصنف مباشرة.
