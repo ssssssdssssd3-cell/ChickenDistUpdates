@@ -1,5 +1,5 @@
-version=4.5.59
+version=4.5.60
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.59&t=1797953412
-sha256=8BBAC35700665932DF09ADDCDB9BA51533D822276E02E2B3F512B89C7BF5E7A3
-changelog=v4.5.59 - 2026-12-22: إصلاح تجاوز التنقل التلقائي بـ Enter عبر ProcessCmdKey في شاشة البحث للالتزام بالترتيب (بحث -> أصناف -> وحدة -> كمية -> سعر -> إضافة).
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.60&t=1797953915
+sha256=E2136BFF51A1103B62ED8712FB96D5548A71CFAB2E4DCA3332007E2A7B9DEA0C
+changelog=v4.5.60 - 2026-12-22: إزالة شريط التنقل السفلي (الرئيسية/المنيو/السلة/حجز طاولة/واتساب) من صفحة المتجر الإلكتروني.
