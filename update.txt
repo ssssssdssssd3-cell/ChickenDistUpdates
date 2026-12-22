@@ -1,5 +1,5 @@
-version=4.5.60
+version=4.5.61
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.60&t=1797953915
-sha256=E2136BFF51A1103B62ED8712FB96D5548A71CFAB2E4DCA3332007E2A7B9DEA0C
-changelog=v4.5.60 - 2026-12-22: إزالة شريط التنقل السفلي (الرئيسية/المنيو/السلة/حجز طاولة/واتساب) من صفحة المتجر الإلكتروني.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.61&t=1797955086
+sha256=8E7BBA284A95F975E9033F802D042C9DF57C293DA8835CFEAF970FC29B2C507F
+changelog=v4.5.61 - 2026-12-22: إظهار 4 أقسام مبدئياً مع زر المزيد في المتجر الإلكتروني، والتمرير التلقائي للأصناف عند الضغط على صورة القسم، ومعالجة صور الأقسام الافتراضية.
