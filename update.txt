@@ -1,5 +1,5 @@
-version=4.5.57
+version=4.5.58
 url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
-download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.57&t=1797952109
-sha256=67035AD103CEC86074EF0B3CF6005D4A12EBCB3D1A965CDD5506B346F352D4D7
-changelog=v4.5.57 - 2026-12-22: ضبط تسلسل التنقل بـ Enter في شاشة البحث: البحث -> الأصناف -> الوحدات -> الكمية -> إنزال الصنف مباشرة.
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.5.58&t=1797953104
+sha256=B0E070103532D70630D2644D9DA5D360C10AEA5F1BEF79EB857270104B23A546
+changelog=v4.5.58 - 2026-12-22: إضافة نموذج المتجر الاحترافي (أحمر وأبيض - EasyOrders)، وخصم بيع % في كارت الصنف، وضبط ترتيب التنقل بـ Enter في شاشة البحث (1->2->3->4->5->6).
