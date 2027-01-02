@@ -1,0 +1,52 @@
+## Build outputs
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+.idea/
+
+## Logs
+*.log
+AppLogs/
+Updates/
+
+## Sensitive config (لا ترفع بيانات الاتصال الحقيقية أو المفاتيح)
+App.config
+Settings.ini
+*.ini
+firebase_config.json
+bot/firebase_config.json
+.env
+*.env
+
+## Node & WhatsApp
+node_modules/
+bot/node_modules/
+bot/.wwebjs_auth/
+bot/.wwebjs_cache/
+.wwebjs_auth/
+.wwebjs_cache/
+
+## OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.userprefs
+*.docstates
+*.bak
+
+## Source Code Protection (لا ترفع الكود المصدري لمستودع التحديثات العام)
+*.cs
+*.csproj
+*.sln
+obfuscar.xml
+Core/
+DAL/
+Forms/
+Services/
+Models/
+Properties/
+

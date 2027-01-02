@@ -1,0 +1,5 @@
+version=4.6.24
+url=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin
+download=https://raw.githubusercontent.com/ssssssdssssd3-cell/ChickenDistUpdates/main/ChickenDist.bin?v=4.6.24&t=1798889824
+sha256=8135E3F6414C40C0AFFFC1ABE23E3C9E11034160AB1DF00A74952F49A17190B0
+changelog=v4.6.24 - 2027-01-02: حزمة تحصين أمني ومعالجة SQL حرجة (تشفير Settings.ini عبر Windows DPAPI، ترقية كلمات المرور إلى PBKDF2-210K، دعم AES-256+HMAC في SecurityHelper، منع SQL Injection في النسخ الاحتياطي، قفل تزامن عقود التقسيط، وعزل ملفات سيرفر التفعيل عن مخرجات البناء).
